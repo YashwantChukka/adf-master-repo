@@ -1,0 +1,117 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "dev-data-factory-yashwant"
+		},
+		"ds_src_aqi_case_accountKey": {
+			"value": ""
+		},
+		"ds_trg_aqi_case_accountKey": {
+			"value": ""
+		},
+		"ls_db_migration_accountKey": {
+			"value": ""
+		},
+		"ls_ds_trg_aqi_all_if_accountKey": {
+			"value": ""
+		},
+		"ls_src_aqi_accountKey": {
+			"value": ""
+		},
+		"ls_src_aqi_all_accountKey": {
+			"value": ""
+		},
+		"ls_src_aqi_all_if_accountKey": {
+			"value": ""
+		},
+		"ls_src_emp_accountKey": {
+			"value": ""
+		},
+		"ls_src_job_history_accountKey": {
+			"value": ""
+		},
+		"ls_trg_aqi_air_quality_accountKey": {
+			"value": ""
+		},
+		"ls_trg_aqi_all_accountKey": {
+			"value": ""
+		},
+		"ls_trg_aqi_all_csv_accountKey": {
+			"value": ""
+		},
+		"ls_trg_aqi_all_csv1_accountKey": {
+			"value": ""
+		},
+		"ls_trg_db_aqi_all_password": {
+			"value": ""
+		},
+		"ls_trg_db_aqii_all_password": {
+			"value": ""
+		},
+		"ls_trg_emp_history_accountKey": {
+			"value": ""
+		},
+		"ds_src_aqi_case_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ds_trg_aqi_case_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_db_migration_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_ds_trg_aqi_all_if_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_src_aqi_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_src_aqi_all_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_src_aqi_all_if_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_src_emp_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_src_job_history_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_trg_aqi_air_quality_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_trg_aqi_all_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_trg_aqi_all_csv_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_trg_aqi_all_csv1_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_trg_db_aqi_all_properties_typeProperties_server": {
+			"value": "database-server-yashwant.database.windows.net"
+		},
+		"ls_trg_db_aqi_all_properties_typeProperties_database": {
+			"value": "database-dev-yashwant"
+		},
+		"ls_trg_db_aqi_all_properties_typeProperties_userName": {
+			"value": "yashwant99"
+		},
+		"ls_trg_db_aqii_all_properties_typeProperties_server": {
+			"value": "database-server-yashwant.database.windows.net"
+		},
+		"ls_trg_db_aqii_all_properties_typeProperties_database": {
+			"value": "database-dev-yashwant"
+		},
+		"ls_trg_db_aqii_all_properties_typeProperties_userName": {
+			"value": "yashwant99"
+		},
+		"ls_trg_emp_history_properties_typeProperties_url": {
+			"value": "https://storagedev1yashwant.dfs.core.windows.net/"
+		}
+	}
+}

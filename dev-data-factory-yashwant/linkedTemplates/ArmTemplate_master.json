@@ -1,0 +1,314 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "dev-data-factory-yashwant"
+		},
+		"ds_src_aqi_case_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ds_src_aqi_case'"
+		},
+		"ds_trg_aqi_case_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ds_trg_aqi_case'"
+		},
+		"ls_db_migration_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_db_migration'"
+		},
+		"ls_ds_trg_aqi_all_if_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_ds_trg_aqi_all_if'"
+		},
+		"ls_src_aqi_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_src_aqi'"
+		},
+		"ls_src_aqi_all_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_src_aqi_all'"
+		},
+		"ls_src_aqi_all_if_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_src_aqi_all_if'"
+		},
+		"ls_src_emp_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_src_emp'"
+		},
+		"ls_src_job_history_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_src_job_history'"
+		},
+		"ls_trg_aqi_air_quality_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_trg_aqi_air_quality'"
+		},
+		"ls_trg_aqi_all_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_trg_aqi_all'"
+		},
+		"ls_trg_aqi_all_csv_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_trg_aqi_all_csv'"
+		},
+		"ls_trg_aqi_all_csv1_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_trg_aqi_all_csv1'"
+		},
+		"ls_trg_db_aqi_all_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'ls_trg_db_aqi_all'"
+		},
+		"ls_trg_db_aqii_all_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'ls_trg_db_aqii_all'"
+		},
+		"ls_trg_emp_history_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_trg_emp_history'"
+		},
+		"ds_src_aqi_case_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ds_trg_aqi_case_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_db_migration_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_ds_trg_aqi_all_if_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_src_aqi_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_src_aqi_all_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_src_aqi_all_if_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_src_emp_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_src_job_history_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_trg_aqi_air_quality_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_trg_aqi_all_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_trg_aqi_all_csv_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_trg_aqi_all_csv1_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"ls_trg_db_aqi_all_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "database-server-yashwant.database.windows.net"
+		},
+		"ls_trg_db_aqi_all_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "database-dev-yashwant"
+		},
+		"ls_trg_db_aqi_all_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "yashwant99"
+		},
+		"ls_trg_db_aqii_all_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "database-server-yashwant.database.windows.net"
+		},
+		"ls_trg_db_aqii_all_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "database-dev-yashwant"
+		},
+		"ls_trg_db_aqii_all_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "yashwant99"
+		},
+		"ls_trg_emp_history_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storagedev1yashwant.dfs.core.windows.net/"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "dev-data-factory-yashwant_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"ds_src_aqi_case_accountKey": {
+						"value": "[parameters('ds_src_aqi_case_accountKey')]"
+					},
+					"ds_trg_aqi_case_accountKey": {
+						"value": "[parameters('ds_trg_aqi_case_accountKey')]"
+					},
+					"ls_db_migration_accountKey": {
+						"value": "[parameters('ls_db_migration_accountKey')]"
+					},
+					"ls_ds_trg_aqi_all_if_accountKey": {
+						"value": "[parameters('ls_ds_trg_aqi_all_if_accountKey')]"
+					},
+					"ls_src_aqi_accountKey": {
+						"value": "[parameters('ls_src_aqi_accountKey')]"
+					},
+					"ls_src_aqi_all_accountKey": {
+						"value": "[parameters('ls_src_aqi_all_accountKey')]"
+					},
+					"ls_src_aqi_all_if_accountKey": {
+						"value": "[parameters('ls_src_aqi_all_if_accountKey')]"
+					},
+					"ls_src_emp_accountKey": {
+						"value": "[parameters('ls_src_emp_accountKey')]"
+					},
+					"ls_src_job_history_accountKey": {
+						"value": "[parameters('ls_src_job_history_accountKey')]"
+					},
+					"ls_trg_aqi_air_quality_accountKey": {
+						"value": "[parameters('ls_trg_aqi_air_quality_accountKey')]"
+					},
+					"ls_trg_aqi_all_accountKey": {
+						"value": "[parameters('ls_trg_aqi_all_accountKey')]"
+					},
+					"ls_trg_aqi_all_csv_accountKey": {
+						"value": "[parameters('ls_trg_aqi_all_csv_accountKey')]"
+					},
+					"ls_trg_aqi_all_csv1_accountKey": {
+						"value": "[parameters('ls_trg_aqi_all_csv1_accountKey')]"
+					},
+					"ls_trg_db_aqi_all_password": {
+						"value": "[parameters('ls_trg_db_aqi_all_password')]"
+					},
+					"ls_trg_db_aqii_all_password": {
+						"value": "[parameters('ls_trg_db_aqii_all_password')]"
+					},
+					"ls_trg_emp_history_accountKey": {
+						"value": "[parameters('ls_trg_emp_history_accountKey')]"
+					},
+					"ds_src_aqi_case_properties_typeProperties_url": {
+						"value": "[parameters('ds_src_aqi_case_properties_typeProperties_url')]"
+					},
+					"ds_trg_aqi_case_properties_typeProperties_url": {
+						"value": "[parameters('ds_trg_aqi_case_properties_typeProperties_url')]"
+					},
+					"ls_db_migration_properties_typeProperties_url": {
+						"value": "[parameters('ls_db_migration_properties_typeProperties_url')]"
+					},
+					"ls_ds_trg_aqi_all_if_properties_typeProperties_url": {
+						"value": "[parameters('ls_ds_trg_aqi_all_if_properties_typeProperties_url')]"
+					},
+					"ls_src_aqi_properties_typeProperties_url": {
+						"value": "[parameters('ls_src_aqi_properties_typeProperties_url')]"
+					},
+					"ls_src_aqi_all_properties_typeProperties_url": {
+						"value": "[parameters('ls_src_aqi_all_properties_typeProperties_url')]"
+					},
+					"ls_src_aqi_all_if_properties_typeProperties_url": {
+						"value": "[parameters('ls_src_aqi_all_if_properties_typeProperties_url')]"
+					},
+					"ls_src_emp_properties_typeProperties_url": {
+						"value": "[parameters('ls_src_emp_properties_typeProperties_url')]"
+					},
+					"ls_src_job_history_properties_typeProperties_url": {
+						"value": "[parameters('ls_src_job_history_properties_typeProperties_url')]"
+					},
+					"ls_trg_aqi_air_quality_properties_typeProperties_url": {
+						"value": "[parameters('ls_trg_aqi_air_quality_properties_typeProperties_url')]"
+					},
+					"ls_trg_aqi_all_properties_typeProperties_url": {
+						"value": "[parameters('ls_trg_aqi_all_properties_typeProperties_url')]"
+					},
+					"ls_trg_aqi_all_csv_properties_typeProperties_url": {
+						"value": "[parameters('ls_trg_aqi_all_csv_properties_typeProperties_url')]"
+					},
+					"ls_trg_aqi_all_csv1_properties_typeProperties_url": {
+						"value": "[parameters('ls_trg_aqi_all_csv1_properties_typeProperties_url')]"
+					},
+					"ls_trg_db_aqi_all_properties_typeProperties_server": {
+						"value": "[parameters('ls_trg_db_aqi_all_properties_typeProperties_server')]"
+					},
+					"ls_trg_db_aqi_all_properties_typeProperties_database": {
+						"value": "[parameters('ls_trg_db_aqi_all_properties_typeProperties_database')]"
+					},
+					"ls_trg_db_aqi_all_properties_typeProperties_userName": {
+						"value": "[parameters('ls_trg_db_aqi_all_properties_typeProperties_userName')]"
+					},
+					"ls_trg_db_aqii_all_properties_typeProperties_server": {
+						"value": "[parameters('ls_trg_db_aqii_all_properties_typeProperties_server')]"
+					},
+					"ls_trg_db_aqii_all_properties_typeProperties_database": {
+						"value": "[parameters('ls_trg_db_aqii_all_properties_typeProperties_database')]"
+					},
+					"ls_trg_db_aqii_all_properties_typeProperties_userName": {
+						"value": "[parameters('ls_trg_db_aqii_all_properties_typeProperties_userName')]"
+					},
+					"ls_trg_emp_history_properties_typeProperties_url": {
+						"value": "[parameters('ls_trg_emp_history_properties_typeProperties_url')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "dev-data-factory-yashwant_ArmTemplate_1",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_1.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'dev-data-factory-yashwant_ArmTemplate_0')]"
+			]
+		}
+	]
+}
