@@ -1,0 +1,16 @@
+{
+	"name": "dev-data-factory-yashwant",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "15a04051-b8e8-44cf-8b8c-347d1acaa647",
+		"tenantId": "ff3748df-ca4c-432b-ad65-33874f29f82d"
+	}
+}

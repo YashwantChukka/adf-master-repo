@@ -1,0 +1,25 @@
+{
+	"name": "ds_trg_aqi_all_csv",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_trg_db_aqii_all",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"TableName": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "DBO",
+			"table": {
+				"value": "@dataset().TableName",
+				"type": "Expression"
+			}
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

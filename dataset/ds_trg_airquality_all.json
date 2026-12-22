@@ -1,0 +1,23 @@
+{
+	"name": "ds_trg_airquality_all",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_trg_aqi_all",
+			"type": "LinkedServiceReference"
+		},
+		"folder": {
+			"name": "trg_aqi"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": "Air_quality",
+				"fileSystem": "silver"
+			}
+		},
+		"schema": {}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
